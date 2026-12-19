@@ -18,3 +18,4 @@ Les sections À propos et Parcours sont statiques et n'ont donc pas besoin de sc
 
 Le formulaire de contact ouvre WhatsApp avec un message prérempli à destination du numéro `+221 77 479 94 79`. Le visiteur doit confirmer l'envoi dans WhatsApp.
 # porto-folio
+# porto-folio
