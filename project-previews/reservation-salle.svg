@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 570">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#122846"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="570" fill="url(#background)"/>
+  <circle cx="1030" cy="100" r="220" fill="#38bdf8" opacity=".06"/>
+  <text x="74" y="104" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3">CAMPUS • RÉSERVATIONS</text>
+  <text x="74" y="204" fill="#ffffff" font-family="Arial, sans-serif" font-size="57" font-weight="700">Réservez votre</text>
+  <text x="74" y="270" fill="#ffffff" font-family="Arial, sans-serif" font-size="57" font-weight="700">espace de travail</text>
+  <text x="78" y="319" fill="#a9bdd3" font-family="Arial, sans-serif" font-size="22">Salles universitaires • Calendrier • Créneaux disponibles</text>
+  <rect x="74" y="365" width="424" height="92" rx="18" fill="#ffffff" opacity=".07" stroke="#ffffff" stroke-opacity=".14"/>
+  <rect x="96" y="386" width="50" height="50" rx="14" fill="url(#accent)"/>
+  <path d="M111 399h20m-20 11h20m-20 11h12" stroke="#07202b" stroke-width="3" stroke-linecap="round"/>
+  <text x="164" y="405" fill="#f1f5f9" font-family="Arial, sans-serif" font-size="20" font-weight="700">Disponibilités en un coup d’œil</text>
+  <text x="164" y="434" fill="#a9bdd3" font-family="Arial, sans-serif" font-size="16">Choisissez une salle et un créneau libre</text>
+  <rect x="640" y="86" width="486" height="395" rx="24" fill="#f8fafc"/>
+  <text x="680" y="136" fill="#0f172a" font-family="Arial, sans-serif" font-size="21" font-weight="700">Calendrier des salles</text>
+  <text x="680" y="168" fill="#64748b" font-family="Arial, sans-serif" font-size="15">SEPTEMBRE 2026</text>
+  <g fill="#64748b" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+    <text x="697" y="210">L</text><text x="755" y="210">M</text><text x="813" y="210">M</text>
+    <text x="871" y="210">J</text><text x="929" y="210">V</text><text x="987" y="210">S</text><text x="1045" y="210">D</text>
+  </g>
+  <g fill="#334155" font-family="Arial, sans-serif" font-size="15" text-anchor="middle">
+    <text x="697" y="251">7</text><text x="755" y="251">8</text><text x="813" y="251">9</text><text x="871" y="251">10</text><text x="929" y="251">11</text><text x="987" y="251">12</text><text x="1045" y="251">13</text>
+    <text x="697" y="297">14</text><text x="755" y="297">15</text><text x="813" y="297">16</text><text x="871" y="297">17</text><text x="929" y="297">18</text><text x="987" y="297">19</text><text x="1045" y="297">20</text>
+    <text x="697" y="343">21</text><text x="755" y="343">22</text><text x="813" y="343">23</text><text x="871" y="343">24</text><text x="929" y="343">25</text><text x="987" y="343">26</text><text x="1045" y="343">27</text>
+  </g>
+  <circle cx="871" cy="291" r="19" fill="#0f9f72"/>
+  <text x="871" y="297" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle">17</text>
+  <rect x="680" y="377" width="406" height="66" rx="14" fill="#ecfdf5"/>
+  <circle cx="705" cy="410" r="8" fill="#10b981"/>
+  <text x="725" y="406" fill="#0f172a" font-family="Arial, sans-serif" font-size="15" font-weight="700">Salle B204</text>
+  <text x="725" y="429" fill="#64748b" font-family="Arial, sans-serif" font-size="13">Disponible • 14 h – 16 h</text>
+</svg>

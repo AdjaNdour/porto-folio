@@ -1,0 +1,135 @@
+<section class="section contact-section" id="contact">
+        <div class="section-header">
+          <span class="section-badge"><i class="fa-solid fa-paper-plane"></i> CONTACT</span>
+          <h2 class="section-title">Collaborons Ensemble !</h2>
+          <p class="section-subtitle">Vous avez un projet en tête ou souhaitez échanger autour d'une opportunité ? Écrivez-moi !</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Left: Contact Details Cards -->
+          <div class="contact-info-col">
+            
+            <div class="contact-info-card">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Email Professionnel</span>
+                <a href="mailto:adjacourandour4@gmail.com" class="contact-value" id="emailLink">
+                  adjacourandour4@gmail.com
+                </a>
+              </div>
+              <button class="btn-copy" id="copyEmailBtn" title="Copier l'adresse email">
+                <i class="fa-regular fa-copy"></i>
+              </button>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Téléphone / WhatsApp</span>
+                <a href="tel:+221774799479" class="contact-value">
+                  +221 77 479 94 79
+                </a>
+              </div>
+              <a href="https://wa.me/221774799479" target="_blank" rel="noopener noreferrer" class="btn-copy whatsapp-btn" title="Contacter sur WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-card-icon">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">Adresse</span>
+                <span class="contact-value">Diamalaye 2, Dakar, Sénégal</span>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-card-icon">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/adja-coura-ndour-721549339/" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  linkedin.com/in/adja-coura-ndour
+                </a>
+              </div>
+              <a href="https://www.linkedin.com/in/adja-coura-ndour-721549339/" target="_blank" rel="noopener noreferrer" class="btn-copy" title="Ouvrir le profil">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="contact-card-icon">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="contact-card-text">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/AdjaNdour" target="_blank" rel="noopener noreferrer" class="contact-value">
+                  github.com/AdjaNdour
+                </a>
+              </div>
+              <a href="https://github.com/AdjaNdour" target="_blank" rel="noopener noreferrer" class="btn-copy" title="Ouvrir GitHub">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-col">
+            <form class="contact-form" id="contactForm">
+              <h3 class="form-title">Envoyez-moi un message</h3>
+              <p class="form-subtitle">WhatsApp s’ouvrira avec votre message prérempli. Vous pourrez ensuite l’envoyer.</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="senderName">Votre Nom complet <span class="required">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" id="senderName" name="name" placeholder="Ex: Moussa Diop" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="senderEmail">Votre Adresse Email <span class="required">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="email" id="senderEmail" name="email" placeholder="Ex: m.diop@example.com" required />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject">Objet du message <span class="required">*</span></label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-tag"></i>
+                  <input type="text" id="senderSubject" name="subject" placeholder="Ex: Proposition de mission / Recrutement" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage">Votre Message <span class="required">*</span></label>
+                <div class="input-wrap textarea-wrap">
+                  <i class="fa-regular fa-comment-dots"></i>
+                  <textarea id="senderMessage" name="message" rows="5" minlength="15" maxlength="800" placeholder="Décrivez votre projet ou votre proposition..." required></textarea>
+                </div>
+                <div class="form-textarea-footer">
+                  <span class="char-counter" id="charCounter">0 / 800</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <span class="btn-text">Envoyer via WhatsApp</span>
+                <i class="fa-brands fa-whatsapp btn-icon"></i>
+                <span class="spinner" id="formSpinner"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>

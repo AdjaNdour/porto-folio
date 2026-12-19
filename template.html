@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accueil | Adja Coura Ndour</title>
+  <meta name="description" content="Accueil — Portfolio d'Adja Coura Ndour, développeuse Full Stack à Dakar." />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="photo.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Mouse spotlight effect -->
+  <div class="mouse-spotlight" id="mouseSpotlight"></div>
+
+  <!-- Main Container Wrapper (Inspired by reference mockup) -->
+  <div class="app-frame">
+
+    <!-- Top Navigation Header -->
+    <div class="app-frame">
+<header class="navbar" id="navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <a href="#home" class="logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-name">Adja</span>
+          <span class="logo-accent">.Dev</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link">Accueil</a>
+          <a href="#about" class="nav-link">À Propos</a>
+          <a href="#skills" class="nav-link">Compétences</a>
+          <a href="#projects" class="nav-link">Projets</a>
+          <a href="#education" class="nav-link">Parcours</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Right Action Controls -->
+        <div class="nav-actions">
+          <!-- Dark/Light Theme Switch -->
+          <button class="theme-toggle" id="themeToggle" aria-label="Passer au mode clair" aria-pressed="false">
+            <i class="fa-solid fa-moon moon-icon"></i>
+            <i class="fa-solid fa-sun sun-icon"></i>
+            <span class="toggle-slider"></span>
+          </button>
+
+          <!-- Download CV Button -->
+          <a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx" class="btn btn-primary btn-cv">
+            <span>Télécharger CV</span>
+            <i class="fa-solid fa-arrow-down-to-bracket"></i>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+<main>
+<!-- PORTFOLIO_SECTIONS -->
+</main>
+<footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="#home" class="logo">
+              <span class="logo-bracket">&lt;</span>
+              <span class="logo-name">Adja</span>
+              <span class="logo-accent">.Dev</span>
+              <span class="logo-bracket">/&gt;</span>
+            </a>
+            <p class="footer-desc">
+              Développeuse Full Stack passionnée par la création de solutions web et mobiles innovantes, performantes et sécurisées.
+            </p>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Accueil</a></li>
+              <li><a href="#about">À Propos</a></li>
+              <li><a href="#skills">Compétences</a></li>
+              <li><a href="#projects">Projets</a></li>
+              <li><a href="#education">Formation & cursus</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Ressources</h4>
+            <ul class="footer-links">
+              <li><a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx">Télécharger CV (.pptx)</a></li>
+              <li><a href="#" id="footerOpenCvBtn">Voir CV en Image</a></li>
+              <li><a href="https://github.com/AdjaNdour" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
+              <li><a href="https://www.linkedin.com/in/adja-coura-ndour-721549339/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">
+            © <span id="currentYear">2026</span> Adja Coura Ndour — Conçu avec passion & créativité.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/adja-coura-ndour-721549339/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/AdjaNdour" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:adjacourandour4@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+221774799479" aria-label="Téléphone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+</div>
+  <button class="back-to-top" id="backToTop" aria-label="Remonter en haut de page">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+<!-- MODAL: CV Preview -->
+  <div class="modal-backdrop" id="cvModalBackdrop">
+    <div class="modal-card modal-card-cv" id="cvModalCard">
+      <button class="modal-close-btn" id="closeCvModalBtn" aria-label="Fermer la modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="cv-modal-header">
+        <h3><i class="fa-solid fa-file-lines"></i> Curriculum Vitae — Adja Coura Ndour</h3>
+        <div class="cv-modal-actions">
+          <a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-download"></i>
+            <span>Télécharger (.pptx)</span>
+          </a>
+        </div>
+      </div>
+      <div class="cv-modal-img-wrap">
+        <img src="cv.png" alt="CV Adja Coura Ndour" class="cv-preview-img" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts communs et comportements par section -->
+  <script src="scripts/shared/toast.js"></script>
+  <script src="scripts/theme.js"></script>
+  <script src="scripts/navigation.js"></script>
+  <script src="scripts/cv-modal.js"></script>
+  <script src="scripts/sections/home.js"></script>
+  <script src="scripts/sections/skills.js"></script>
+  <script src="scripts/sections/projects.js"></script>
+  <script src="scripts/sections/contact.js"></script>
+</body>
+</html>
