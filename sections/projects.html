@@ -24,6 +24,10 @@
           <span class="tech-tag"><i class="fa-solid fa-code"></i> TypeScript</span>
           <span class="tech-tag"><i class="fa-brands fa-node-js"></i> Node.js & Express</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions">
           <a class="btn-card-action" href="https://github.com/AdjaNdour/online-courses-frontend" target="_blank" rel="noopener noreferrer" aria-label="Dépôt Frontend Online Courses sur GitHub">
             <span>Dépôt Frontend</span>
@@ -35,6 +39,48 @@
           </a>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">Online Courses est une plateforme d’apprentissage qui réunit dans un même produit les besoins des apprenants, des enseignants et de l’administration. Les apprenants peuvent retrouver les formations auxquelles ils sont inscrits, consulter leur progression et accéder aux contenus pédagogiques. Les enseignants disposent d’un espace pour créer et mettre à jour des cours, organiser leurs modules et leurs leçons, et préparer des sessions en direct. Un espace d’administration donne une vue d’ensemble sur les cours, les inscriptions et l’activité de la plateforme. L’application s’appuie sur une interface React et une API Node.js / Express en TypeScript ; les deux parties sont maintenues dans des dépôts séparés.</p>
+        <h3 class="modal-section-title">Organisation du projet</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Le frontend et le backend sont organisés dans deux dépôts distincts.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>L’interface React communique avec une API Node.js / Express.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Le projet utilise TypeScript pour le développement de l’API.</span></li>
+        </ul>
+        <h3 class="modal-section-title">Captures de la plateforme</h3>
+        <div class="project-screenshot-gallery">
+        
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-login.png" alt="Écran de connexion à la plateforme Online Courses" loading="lazy" decoding="async" />
+            <figcaption>Écran de connexion</figcaption>
+          </figure>
+            <figure class="project-screenshot">
+            <img src="project-previews/online-courses-admindashboard.png" alt="Tableau de bord de l’espace administrateur d’Online Courses" loading="lazy" decoding="async" />
+            <figcaption>Tableau de bord administrateur</figcaption>
+          </figure>
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-learner-courses.png" alt="Espace apprenant affichant les cours suivis" loading="lazy" decoding="async" />
+            <figcaption>Espace apprenant — mes cours</figcaption>
+          </figure>
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-teacher-courses.png" alt="Espace enseignant avec la liste des cours" loading="lazy" decoding="async" />
+            <figcaption>Gestion des cours côté enseignant</figcaption>
+          </figure>
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-teacher-detailsCourses.png" alt="Page de détails d’une formation" loading="lazy" decoding="async" />
+            <figcaption>Détails d’une formation</figcaption>
+          </figure>
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-teacher-lives.png" alt="Espace enseignant consacré aux cours en direct" loading="lazy" decoding="async" />
+            <figcaption>Cours en direct</figcaption>
+          </figure>
+          <figure class="project-screenshot">
+            <img src="project-previews/online-courses-teacher-update-courses.png" alt="Interface de création et de modification d’un cours" loading="lazy" decoding="async" />
+            <figcaption>Création et modification d’un cours</figcaption>
+          </figure>
+        </div>
+      </template>
     </article>
 
     <article class="project-card project-card-live" data-category="live">
@@ -54,6 +100,10 @@
           <span class="tech-tag"><i class="fa-solid fa-heart-pulse"></i> Santé</span>
           <span class="tech-tag"><i class="fa-solid fa-hand-holding-heart"></i> Don de sang</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions project-repo-actions">
           <a class="btn-card-action" href="https://hemopulse.onrender.com/" target="_blank" rel="noopener noreferrer">
             <span>Découvrir le projet</span>
@@ -65,6 +115,16 @@
           </a>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">HemoPulse est un projet numérique consacré au don de sang et à la solidarité. Il part d’un besoin concret : rendre plus simple la rencontre entre les personnes ou structures qui recherchent du sang et les donneurs susceptibles de se mobiliser. La plateforme centralise cette démarche dans une expérience web, afin de rendre les besoins plus visibles et de faciliter la prise de contact autour d’une demande. Son ambition est de soutenir la mobilisation des donneurs et la circulation de l’information à l’échelle nationale. Le projet est consultable en ligne et son code est hébergé sur GitLab.</p>
+        <h3 class="modal-section-title">Points clés</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Mettre en relation les personnes qui ont besoin de sang et les donneurs.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Répondre à un enjeu de santé grâce à une plateforme numérique solidaire.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Le projet est accessible en ligne.</span></li>
+        </ul>
+      </template>
     </article>
 
     <article class="project-card project-card-live" data-category="github">
@@ -85,6 +145,10 @@
           <span class="tech-tag"><i class="fa-solid fa-database"></i> MySQL</span>
           <span class="tech-tag"><i class="fa-solid fa-cubes"></i> Eloquent</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions project-repo-actions">
           <a class="btn-card-action" href="https://github.com/AdjaNdour/php-reservation-salle" target="_blank" rel="noopener noreferrer" aria-label="Code source du projet Réservation de salles sur GitHub">
             <span>Voir le dépôt</span>
@@ -92,6 +156,16 @@
           </a>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">Cette application web facilite la consultation des salles universitaires et la gestion de leurs réservations. Elle s’appuie sur des règles métier pour vérifier qu’une salle est disponible et éviter les chevauchements de créneaux avant d’enregistrer une réservation. Le projet met l’accent sur une séparation claire des responsabilités : routage, validation, contrôleurs, services métier et accès aux données sont répartis en couches distinctes. Réalisée en PHP orienté objet avec MySQL et Eloquent, l’application utilise également des composants comme FastRoute et PHP-DI, sans s’appuyer sur un framework complet.</p>
+        <h3 class="modal-section-title">Points clés</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Gestion des salles et de leurs réservations.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Prévention des conflits entre les créneaux réservés.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Développée en PHP orienté objet avec MySQL et Eloquent.</span></li>
+        </ul>
+      </template>
     </article>
 
     <article class="project-card project-card-live" data-category="live javascript">
@@ -111,6 +185,10 @@
           <span class="tech-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
           <span class="tech-tag"><i class="fa-solid fa-dumbbell"></i> Sport & fitness</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions">
           <a class="btn-card-action" href="https://gims-js-kappa.vercel.app/" target="_blank" rel="noopener noreferrer">
             <span>Découvrir le projet</span>
@@ -119,6 +197,16 @@
           <span class="project-link-icon" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></span>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">Gim’s Finder est une application web de découverte et de gestion de salles de sport. Chaque fiche permet de consulter des informations utiles sur une salle, comme son adresse, son prix mensuel, ses équipements et les coachs associés, avec une galerie d’images pour la présenter. Le parcours d’abonnement recueille les informations et l’objectif du membre, puis crée un abonnement lié à la salle choisie. Côté coach, l’application permet de retrouver ses clients et de gérer leurs abonnements ; côté membre, elle propose un emploi du temps organisé par jour. Le projet est construit en JavaScript avec des vues modulaires et une navigation par routes.</p>
+        <h3 class="modal-section-title">Points clés</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Découverte et comparaison de salles de sport.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Outil pensé pour accompagner l’organisation des entraînements.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Application développée en JavaScript et disponible en ligne.</span></li>
+        </ul>
+      </template>
     </article>
 
     <article class="project-card project-card-live" data-category="live">
@@ -138,6 +226,10 @@
           <span class="tech-tag"><i class="fa-solid fa-city"></i> Ville</span>
           <span class="tech-tag"><i class="fa-solid fa-people-group"></i> Citoyenneté</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions">
           <a class="btn-card-action" href="https://signalement-urbain.onrender.com/" target="_blank" rel="noopener noreferrer">
             <span>Découvrir le projet</span>
@@ -146,6 +238,16 @@
           <span class="project-link-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">Signal City Sénégal est une plateforme citoyenne dédiée aux problèmes rencontrés dans l’espace urbain. Elle a pour objectif de permettre aux habitants de signaler une situation et de retrouver un point de suivi pour les signalements, plutôt que de laisser ces informations dispersées. En réunissant le signalement et son suivi dans un service numérique, le projet cherche à rendre les problèmes locaux plus visibles et à faciliter leur prise en charge. La plateforme est proposée en ligne et s’inscrit dans une démarche de participation citoyenne et d’amélioration du cadre de vie.</p>
+        <h3 class="modal-section-title">Points clés</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Permettre le signalement de problèmes rencontrés en ville.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Faciliter le suivi des signalements.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Encourager la participation citoyenne grâce au numérique.</span></li>
+        </ul>
+      </template>
     </article>
 
     <article class="project-card project-card-live" data-category="live">
@@ -165,6 +267,10 @@
           <span class="tech-tag"><i class="fa-solid fa-folder-open"></i> Démarches publiques</span>
           <span class="tech-tag"><i class="fa-solid fa-landmark"></i> Sénégal</span>
         </div>
+        <button class="project-details-trigger" type="button" aria-haspopup="dialog" aria-controls="projectDetailsModal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Voir détails</span>
+        </button>
         <div class="project-footer-actions">
           <a class="btn-card-action" href="https://e-senegal-2.onrender.com/" target="_blank" rel="noopener noreferrer">
             <span>Découvrir le projet</span>
@@ -173,6 +279,16 @@
           <span class="project-link-icon" aria-hidden="true"><i class="fa-solid fa-globe"></i></span>
         </div>
       </div>
+      <template class="project-details-template">
+        <h3 class="modal-section-title">Présentation complète</h3>
+        <p class="project-details-description">E-Sénégal est un prototype de guichet numérique consacré aux démarches publiques au Sénégal. L’idée est de rassembler dans un même espace des informations sur les formalités administratives afin que les usagers puissent plus facilement repérer les démarches qui les concernent et commencer leurs recherches sans naviguer entre de multiples sources. Le projet explore ainsi comment une interface centralisée peut rendre les services publics plus accessibles et plus simples à comprendre. Il s’agit d’un prototype présenté en ligne, et non d’un portail officiel de l’administration.</p>
+        <h3 class="modal-section-title">Points clés</h3>
+        <ul class="modal-feature-list">
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Centraliser des démarches publiques au sein d’un même guichet numérique.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Rendre les formalités plus simples à retrouver pour les usagers.</span></li>
+          <li><i class="fa-solid fa-check" aria-hidden="true"></i><span>Le projet est présenté comme un prototype.</span></li>
+        </ul>
+      </template>
     </article>
   </div>
 </section>

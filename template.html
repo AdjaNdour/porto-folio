@@ -7,7 +7,7 @@
   <meta name="description" content="Accueil — Portfolio d'Adja Coura Ndour, développeuse Full Stack à Dakar." />
   
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="photo.jpeg" />
+  <link rel="icon" type="image/jpeg" href="cv/photo.jpeg" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,10 +29,7 @@
   <!-- Mouse spotlight effect -->
   <div class="mouse-spotlight" id="mouseSpotlight"></div>
 
-  <!-- Main Container Wrapper (Inspired by reference mockup) -->
-  <div class="app-frame">
-
-    <!-- Top Navigation Header -->
+  <!-- Top Navigation Header -->
     <div class="app-frame">
 <header class="navbar" id="navbar">
       <div class="nav-container">
@@ -64,7 +61,7 @@
           </button>
 
           <!-- Download CV Button -->
-          <a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx" class="btn btn-primary btn-cv">
+          <a href="cv/CV_Adja_Coura_Ndour.pdf" download="CV_Adja_Coura_Ndour.pdf" class="btn btn-primary btn-cv">
             <span>Télécharger CV</span>
             <i class="fa-solid fa-arrow-down-to-bracket"></i>
           </a>
@@ -111,7 +108,7 @@
           <div class="footer-nav-col">
             <h4 class="footer-heading">Ressources</h4>
             <ul class="footer-links">
-              <li><a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx">Télécharger CV (.pptx)</a></li>
+              <li><a href="cv/CV_Adja_Coura_Ndour.pdf" download="CV_Adja_Coura_Ndour.pdf">Télécharger CV (.pdf)</a></li>
               <li><a href="#" id="footerOpenCvBtn">Voir CV en Image</a></li>
               <li><a href="https://github.com/AdjaNdour" target="_blank" rel="noopener noreferrer">GitHub Profile</a></li>
               <li><a href="https://www.linkedin.com/in/adja-coura-ndour-721549339/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></li>
@@ -136,6 +133,21 @@
   <button class="back-to-top" id="backToTop" aria-label="Remonter en haut de page">
     <i class="fa-solid fa-chevron-up"></i>
   </button>
+  <div class="modal-backdrop" id="projectDetailsModal" aria-hidden="true">
+    <div
+      class="modal-card project-details-modal"
+      id="projectDetailsDialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="projectDetailsTitle"
+      tabindex="-1"
+    >
+      <button class="modal-close-btn" id="closeProjectDetailsBtn" aria-label="Fermer les détails du projet">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div id="projectDetailsContent"></div>
+    </div>
+  </div>
 <!-- MODAL: CV Preview -->
   <div class="modal-backdrop" id="cvModalBackdrop">
     <div class="modal-card modal-card-cv" id="cvModalCard">
@@ -145,14 +157,20 @@
       <div class="cv-modal-header">
         <h3><i class="fa-solid fa-file-lines"></i> Curriculum Vitae — Adja Coura Ndour</h3>
         <div class="cv-modal-actions">
-          <a href="CV.pptx" download="CV_Adja_Coura_Ndour.pptx" class="btn btn-primary btn-sm">
+          <a href="cv/CV_Adja_Coura_Ndour.pdf" download="CV_Adja_Coura_Ndour.pdf" class="btn btn-primary btn-sm">
             <i class="fa-solid fa-download"></i>
-            <span>Télécharger (.pptx)</span>
+            <span>Télécharger (.pdf)</span>
           </a>
         </div>
       </div>
       <div class="cv-modal-img-wrap">
-        <img src="cv.png" alt="CV Adja Coura Ndour" class="cv-preview-img" />
+        <iframe
+          src="cv/CV_Adja_Coura_Ndour.pdf"
+          title="Curriculum Vitae d'Adja Coura Ndour"
+          class="cv-preview-frame"
+        >
+          <a href="cv/CV_Adja_Coura_Ndour.pdf">Ouvrir le CV au format PDF</a>
+        </iframe>
       </div>
     </div>
   </div>
